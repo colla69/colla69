@@ -1,5 +1,3 @@
-![I build things to find out how they work.](banner.png)
-
 ### Hi, I'm Andrea 👋
 
 Software engineer in München. I build things to find out how they work, and lately I build them with AI agents.
