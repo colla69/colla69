@@ -1,0 +1,23 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/latest_posts.py
+      - name: Commit when the list changed
+        run: |
+          if git diff --quiet README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898289+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'docs: update latest blog posts'
+          git push
