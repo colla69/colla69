@@ -8,6 +8,12 @@ Software engineer in Munich. I build things to find out how they work, and latel
 - 🎮 **[seedborn](https://github.com/colla69/seedborn)**: my first video game, made because I can, and because my agent tooling needs real work to get better on
 - 📈 **[PlayCryptoWithAI](https://github.com/colla69/PlayCryptoWithAI)**: a crypto trading system and my first large agent project, since rewritten from scratch
 
+### ✍️ Latest writing
+
+<!-- blog:start -->
+- [Sounds Like Me Spirit](https://colarietitosti.info/blog/sounds-like-me-spirit?from=github): I taught Claude to write like me.
+<!-- blog:end -->
+
 Day job: Senior IT Consultant at msg for banking. Java, Spring, Angular, AWS.
 
-[Website](https://cv.colarietitosti.info/) · [LinkedIn](https://www.linkedin.com/in/actosti/) · [Email](mailto:a.colarietitosti@googlemail.com)
+[Website](https://colarietitosti.info/) · [LinkedIn](https://www.linkedin.com/in/actosti/) · [Email](mailto:a.colarietitosti@googlemail.com)
